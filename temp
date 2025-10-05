@@ -1,0 +1,29 @@
+atlascloud mongoDB ----> compas import ----> cluster ----> database ----> schema ----> model
+collection ----> document.
+
+# I am having an amazing day at goa beach #travel #beach
+
+User-
+email-
+password-
+name-
+
+sign -- email/password
+
+getUserByemail
+compare the password true? sign in
+
+
+issue that user a JWT token
+
+/signIN
+/creageTweet - content,image,Token -create service
+//
+
+Tweet1 - India is bettwr than pak
+        |
+Tweet2 - pak is better (comment) -- parentTweet(tweet1)
+        |
+Tweet3 - china is better(comment) -- parentTweet(tweet2)
+        |
+Tweet4 - russia is better (comment) -- parentTweet(tweet3)
